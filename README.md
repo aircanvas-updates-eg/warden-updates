@@ -20,11 +20,11 @@ previous one. The app only downloads when the number is greater than what it has
 1. Build the bundle: the five files above, zipped flat (no folder inside).
 2. Create a release tagged `v<N>` with `version.txt` = N and `game.zip` attached.
    Keep the APK attached too, or leave it only on the release it was built in — the APK link for
-   users is pinned per tag: `releases/download/v13/WardenGame-1.0.0.apk`.
+   users is pinned per tag: `releases/download/v13/WardenGame-1.0.1.apk`.
 
 ## APK
 
-- `com.instinct.warden`, versionName `1.0.0 (content 13)`, versionCode 1, minSdk 21, targetSdk 34.
+- `com.instinct.warden`, versionName `1.0.1 (content 13)`, versionCode 2, minSdk 21, targetSdk 34.
 - Signed with a dedicated keystore (CN=Hares El Ghaba). The keystore is not in this repo; keep it
   safe so future APK builds install over the current one.
 - The APK ships content 13 in its assets, so it works offline from the first launch. Updates only
